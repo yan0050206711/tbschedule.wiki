@@ -2,12 +2,14 @@ tbschedule是一个支持分布式的调度框架，让批量任务或者不断�
 
 代码来自http://code.taobao.org/p/tbschedule/src/
 
-# Getting Started
-## 1. 获取代码，并在本地打包
+## Getting Started
+### 1. 获取代码，并在本地打包
 
-clone https://github.com/yan0050206711/tbschedule.git
-cd tbschedule
-mvn package
+`clone https://github.com/yan0050206711/tbschedule.git`
+
+`cd tbschedule`
+
+`mvn package`
 
 打包之后，在tbschedule-core和tbschedule-console下面会分别生成：
 
@@ -17,12 +19,16 @@ tbschedule-console\target\tbschedule-console-3.4.0.war
 
 将tbschedule-core发布到你的私服：
 
-mvn deploy
-## 2. 依赖核心jar包，开发业务代码
+mvn dep#oy
+### 2. 依赖核心jar包，开发业务代码
 在工程中添加如下依赖：
 
-<dependency>
-    <groupId>com.taobao.pamirs.schedule</groupId>
-    <artifactId>tbschedule-core</artifactId>
-    <version>3.3.3.3</version>
-</dependency>
+`<dependency>`
+
+    `<groupId>com.taobao.pamirs.schedule</groupId>`
+
+    `<artifactId>tbschedule-core</artifactId>`
+
+    `<version>3.3.3.3</version>`
+
+`</dependency>`
