@@ -25,10 +25,10 @@ mvn dep#oy
 
 `<dependency>`
 
-    `<groupId>com.taobao.pamirs.schedule</groupId>`
+    <groupId>com.taobao.pamirs.schedule</groupId>
 
-    `<artifactId>tbschedule-core</artifactId>`
+    <artifactId>tbschedule-core</artifactId>
 
-    `<version>3.3.3.3</version>`
+    <version>3.3.3.3</version>
 
 `</dependency>`
