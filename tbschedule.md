@@ -12,9 +12,9 @@ mvn package
 ```
 打包之后，在tbschedule-core和tbschedule-console下面会分别生成：
 
-tbschedule-core\target\tbschedule-core-3.4.0.jar
+tbschedule-core\target\tbschedule-core-3.3.3.3.jar
 
-tbschedule-console\target\tbschedule-console-3.4.0.war
+tbschedule-console\target\tbschedule-console-3.3.3.3.war
 
 ### 2. 依赖核心jar包，开发业务代码
 在工程中添加如下依赖：
