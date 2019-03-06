@@ -5,11 +5,9 @@ tbschedule是一个支持分布式的调度框架，让批量任务或者不断�
 # Getting Started
 ## 1. 获取代码，并在本地打包
 
-***
 clone https://github.com/yan0050206711/tbschedule.git
 cd tbschedule
 mvn package
-***
 
 打包之后，在tbschedule-core和tbschedule-console下面会分别生成：
 
